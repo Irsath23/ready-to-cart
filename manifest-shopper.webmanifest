@@ -1,0 +1,1 @@
+{"id":"./shopper-app","name":"Ready to Cart Shopper","short_name":"Shopper","description":"Shop groceries and manage your basket.","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f2f6f4","theme_color":"#0b6b50","icons":[{"src":"./assets/icons/app-shopper.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

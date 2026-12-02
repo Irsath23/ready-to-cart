@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 1338)
-Total output lines: 58
-
 # Ready to Cart
 
 A browser-based grocery shopping demo. It uses browser storage and has no build step or package installation.
@@ -35,7 +32,11 @@ Customers choose a city and delivery area when adding or editing an address. Adm
 
 The demo saves the partner application reference, fictional display name, area, vehicle, availability, and review status in this browser. Admin → Partner incidents can record an issue against that reference and move it through Open, In review, and Resolved. Records stay in this browser profile; this is not an alerting or secure personnel system. Do not enter real contact information or identity-document details. Pending or declined demo applications can be restarted in Rider registration.
 
-The p…138 tokens truncated… demonstrations only: no money is charged, collected, or marked paid. Order amounts are estimates.
+The production SQL foundation adds `delivery_partners` and `delivery_partner_incidents` with row-level security. It stores verification status only, has no Aadhaar/licence/document fields, and is not connected to the demo forms. A responsible adult/business owner must review any real deployment.
+
+## Billing and payment demo
+
+The bill itemizes item subtotal, coupon discount, delivery fee, and handling fee. A valid coupon is required to continue once entered; clear an inactive, expired, or ineligible code to proceed without it. Payment choices are demonstrations only: no money is charged, collected, or marked paid. Order amounts are estimates.
 
 ## Product images and data
 
@@ -54,4 +55,3 @@ The home page displays every active coupon offer. Turn each offer on or off in A
 This is a static website. Keep the HTML pages, JavaScript files, `styles.css`, CSV, and `assets` folder together when hosting it. The app is currently in local-only mode: Supabase scripts are not loaded, staff sign-in is off, and changes stay in this browser profile. `SUPABASE-SETUP.md` is retained only as an optional guide if you intentionally reconnect later.
 
 This project is not ready to accept live customer orders or payments. See [`LIVE-STORE-SETUP.md`](LIVE-STORE-SETUP.md) for the secure data foundation and launch work that remains.
-

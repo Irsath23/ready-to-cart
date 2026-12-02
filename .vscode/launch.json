@@ -1,0 +1,85 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Open Shopper page (Chrome)",
+      "url": "http://127.0.0.1:8000/index.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-msedge",
+      "request": "launch",
+      "name": "Open Shopper page (Edge)",
+      "url": "http://127.0.0.1:8000/index.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Open Store app (Chrome)",
+      "url": "http://127.0.0.1:8000/store.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-msedge",
+      "request": "launch",
+      "name": "Open Store app (Edge)",
+      "url": "http://127.0.0.1:8000/store.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Open Rider app (Chrome)",
+      "url": "http://127.0.0.1:8000/rider.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-msedge",
+      "request": "launch",
+      "name": "Open Rider app (Edge)",
+      "url": "http://127.0.0.1:8000/rider.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Open Admin app (Chrome)",
+      "url": "http://127.0.0.1:8000/admin.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-msedge",
+      "request": "launch",
+      "name": "Open Admin app (Edge)",
+      "url": "http://127.0.0.1:8000/admin.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Open Monitor app (Chrome)",
+      "url": "http://127.0.0.1:8000/monitor.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "pwa-msedge",
+      "request": "launch",
+      "name": "Open Monitor app (Edge)",
+      "url": "http://127.0.0.1:8000/monitor.html",
+      "preLaunchTask": "Serve Ready to Cart",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}

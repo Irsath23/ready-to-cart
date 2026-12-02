@@ -1,0 +1,20 @@
+{
+  "id": "./index.html",
+  "name": "Ready to Cart",
+  "short_name": "Ready to Cart",
+  "description": "Shop groceries and manage local deliveries.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f4",
+  "theme_color": "#0b6b50",
+  "icons": [
+    { "src": "./assets/icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Shopper", "short_name": "Shop", "url": "./index.html", "icons": [{ "src": "./assets/icons/app-shopper.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Store", "short_name": "Store", "url": "./store.html", "icons": [{ "src": "./assets/icons/app-store.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Rider", "short_name": "Rider", "url": "./rider.html", "icons": [{ "src": "./assets/icons/app-rider.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Admin", "short_name": "Admin", "url": "./admin.html", "icons": [{ "src": "./assets/icons/app-admin.svg", "sizes": "any", "type": "image/svg+xml" }] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Serve Ready to Cart",
+      "type": "process",
+      "command": "python",
+      "args": ["-u", "tools/serve.py"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "ready-to-cart-server",
+        "pattern": { "regexp": "^$", "file": 1, "message": 1 },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^$",
+          "endsPattern": "^Ready to Cart is running at"
+        }
+      }
+    }
+  ]
+}

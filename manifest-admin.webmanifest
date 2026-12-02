@@ -1,0 +1,1 @@
+{"id":"./admin-app","name":"Ready to Cart Admin","short_name":"Admin","description":"Manage products, orders, and store settings.","start_url":"./admin.html","scope":"./","display":"standalone","background_color":"#f2f6f4","theme_color":"#58438f","icons":[{"src":"./assets/icons/app-admin.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

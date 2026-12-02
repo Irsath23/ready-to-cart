@@ -1,0 +1,1 @@
+{"id":"./rider-app","name":"Ready to Cart Rider","short_name":"Rider","description":"Manage deliveries and live tracking.","start_url":"./rider.html","scope":"./","display":"standalone","background_color":"#f2f6f4","theme_color":"#bd6420","icons":[{"src":"./assets/icons/app-rider.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
